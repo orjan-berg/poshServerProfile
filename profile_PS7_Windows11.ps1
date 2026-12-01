@@ -34,6 +34,15 @@ Set-PSReadLineOption -Color @{
 }
 
 # ====================================================================
+# 2b. Eksterne skript
+# ====================================================================
+
+$exNewOrgnrScript = "$env:USERPROFILE\utvikling\Powershell\exNewOrgnr\exNewOrgnr.ps1"
+if (Test-Path $exNewOrgnrScript) {
+    . $exNewOrgnrScript
+}
+
+# ====================================================================
 # 3. Funksjoner og Aliaser
 # ====================================================================
 
